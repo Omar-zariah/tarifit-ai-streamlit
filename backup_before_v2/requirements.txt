@@ -1,0 +1,2 @@
+streamlit>=1.40,<3
+requests>=2.31,<3
